@@ -1,0 +1,91 @@
+/* Base */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #111;
+}
+
+/* Layout helpers */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Header / Nav */
+header {
+  background-color: #003366;
+  color: #fff;
+  padding: 1rem 0;
+}
+.hero { padding: 0; } /* keep header compact like vanilla */
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+nav img.logo,
+nav img {
+  width: 140px;
+  height: auto;
+}
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.nav-links a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+/* Main */
+main.container {
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+}
+h2 {
+  margin: 0 0 1rem 0;
+  border-bottom: 2px solid #003366;
+  padding-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+/* Department sections (stacked) */
+.department {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  background: #fafafa;
+}
+.department h3, .department h4 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+  color: #003366;
+}
+.department ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin: 0;
+}
+.department li { line-height: 1.6; }
+
+/* Footer */
+footer {
+  background-color: #f3f3f3;
+  border-top: 1px solid #e5e5e5;
+  padding: 1rem 0;
+  color: #333;
+  font-size: 0.95rem;
+}
